@@ -164,15 +164,16 @@
       footer: 'Parakh पूरी तरह आपके ब्राउज़र में चलता है। हेल्पलाइन: 1930। रिपोर्ट: cybercrime.gov.in'
     }
   };
-  var CALL_TITLES_HI = { call_a: 'नकली बैंक अफ़सर, OTP और अकाउंट ब्लॉक', call_b: 'डिजिटल अरेस्ट, नकली CBI अफ़सर' };
-  function callTitle(c) { return (lang === 'hi' && CALL_TITLES_HI[c.id]) || c.title; }
+  function callTitle(c) { return (lang === 'hi' && c.title_hi) || c.title; }
+  // A call line in the language on screen. Microphone lines only have text.
+  function lineText(ln) { return (lang === 'hi' && ln.text_hi) || ln.text; }
 
   var lang = 'en';
   function t(key) {
     var v = (TEXT[lang] && TEXT[lang][key]);
     return v !== undefined ? v : TEXT.en[key];
   }
-  function fi() { return lang === 'hi' ? 1 : 0; } // flag text index: 0 English, 1 Hinglish
+  function fi() { return lang === 'hi' ? 1 : 0; } // flag text index: 0 English, 1 Hindi
 
   function applyText() {
     document.documentElement.lang = lang;
@@ -189,7 +190,7 @@
   }
   // Wraps the given spans of text in <mark>. Spans are {s, e} offsets.
   // A span is stretched to the end of its last word so we never mark half a word.
-  var WORD = /[A-Za-z0-9ऀ-ॿ]/;
+  var WORD = /[A-Za-z0-9ऀ-ॣ०-ॿ]/; // Devanagari letters, not the danda (।)
   function highlight(text, spans) {
     var grown = spans.map(function (sp) {
       var e = sp.e;
@@ -225,22 +226,34 @@
   tabs.forEach(function (tb) { tb.addEventListener('click', function () { showTab(tb.id); }); });
 
   // ---------- 1. Check a message ----------
-  var SAMPLE_PICKS = [
-    { id: 31, label: { en: 'Refund + collect request', hi: 'रिफंड + कलेक्ट रिक्वेस्ट' } },
-    { id: 9, label: { en: 'UPI ID block (Hinglish)', hi: 'UPI ID ब्लॉक (Hinglish)' } },
-    { id: 16, label: { en: 'Real bank alert', hi: 'असली बैंक मैसेज' } }
-  ];
+  // Three samples per language: two scams and one real message.
+  var SAMPLE_PICKS = {
+    en: [
+      { id: 31, label: 'Refund + collect request' },
+      { id: 13, label: 'UPI ID block + KYC link' },
+      { id: 16, label: 'Real bank alert' }
+    ],
+    hi: [
+      { id: 21, label: 'रिफंड + कलेक्ट रिक्वेस्ट' },
+      { id: 3, label: 'सिम बंद + KYC लिंक' },
+      { id: 36, label: 'असली बैंक मैसेज' }
+    ]
+  };
+  function sampleFitsLang(s) {
+    var l = String(s.lang || '');
+    return lang === 'hi' ? l.indexOf('Hindi') === 0 : l === 'English';
+  }
   var lastText = null;
 
   function renderSamples() {
     var box = $('samples');
     box.innerHTML = '';
-    SAMPLE_PICKS.forEach(function (pick) {
-      var s = DATA.samples.filter(function (x) { return x.id === pick.id; })[0];
+    SAMPLE_PICKS[lang].forEach(function (pick) {
+      var s = DATA.samples.filter(function (x) { return x.id === pick.id && sampleFitsLang(x); })[0];
       if (!s) return;
       var b = el('button', 'chip');
       b.type = 'button';
-      b.textContent = pick.label[lang] || pick.label.en;
+      b.textContent = pick.label;
       b.addEventListener('click', function () { $('msg').value = s.text; runCheck(); });
       box.appendChild(b);
     });
@@ -324,7 +337,7 @@
       if (ln.speaker === 'victim') return;
       if (joined) joined += '\n';
       offsets[i] = joined.length;
-      joined += ln.text;
+      joined += lineText(ln);
     });
     var r = P.analyze(joined);
 
@@ -334,11 +347,11 @@
       var start = offsets[i], mine = [];
       if (start >= 0) {
         r.spans.forEach(function (sp) {
-          if (sp.s >= start && sp.e <= start + ln.text.length) mine.push({ s: sp.s - start, e: sp.e - start });
+          if (sp.s >= start && sp.e <= start + lineText(ln).length) mine.push({ s: sp.s - start, e: sp.e - start });
         });
       }
       var div = el('div', 'line ' + (ln.speaker === 'victim' ? 'victim' : 'scammer') + (mine.length ? ' flagged' : '') + (ln.interim ? ' interim' : ''));
-      div.innerHTML = '<span class="who">' + esc(t('who_' + ln.speaker)) + '</span>' + highlight(ln.text, mine);
+      div.innerHTML = '<span class="who">' + esc(t('who_' + ln.speaker)) + '</span>' + highlight(lineText(ln), mine);
       box.appendChild(div);
     });
     box.scrollTop = box.scrollHeight;
@@ -379,7 +392,7 @@
     var i = 0;
     function next() {
       if (i >= script.lines.length) { stopCall(); return; }
-      call.lines.push({ speaker: script.lines[i].speaker, text: script.lines[i].text });
+      call.lines.push({ speaker: script.lines[i].speaker, text: script.lines[i].text, text_hi: script.lines[i].text_hi });
       i++;
       renderCall();
       call.timer = setTimeout(next, 1500);
@@ -476,15 +489,21 @@
   });
 
   // ---------- 4. Language toggle ----------
-  document.querySelectorAll('[data-lang]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      lang = b.getAttribute('data-lang');
-      document.querySelectorAll('[data-lang]').forEach(function (x) {
-        x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
-      });
-      try { localStorage.setItem('parakh-lang', lang); } catch (err) { /* storage blocked */ }
-      refresh();
+  function setLang(next, save) {
+    if (next !== 'en' && next !== 'hi') next = 'en';
+    lang = next;
+    document.querySelectorAll('[data-lang]').forEach(function (x) {
+      x.setAttribute('aria-pressed', x.getAttribute('data-lang') === lang ? 'true' : 'false');
     });
+    if (save) { try { localStorage.setItem('parakh-lang', lang); } catch (err) { /* storage blocked */ } }
+    // The microphone language is set when listening starts, so restart it in the new language.
+    var micWasOn = call.mode === 'mic';
+    if (micWasOn) stopCall();
+    refresh();
+    if (micWasOn) startMic();
+  }
+  document.querySelectorAll('[data-lang]').forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang'), true); });
   });
 
   // ---------- Start ----------
@@ -500,6 +519,6 @@
   }
   var saved = null;
   try { saved = localStorage.getItem('parakh-lang'); } catch (err) { /* storage blocked */ }
-  var startBtn = saved && document.querySelector('[data-lang="' + saved + '"]');
-  if (startBtn) startBtn.click(); else refresh();
+  // No saved choice yet: follow the browser language, without saving it.
+  setLang(saved || (/^hi/i.test(navigator.language || '') ? 'hi' : 'en'), false);
 })();

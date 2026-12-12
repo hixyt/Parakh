@@ -31,7 +31,7 @@ No build step and no API keys.
 | `app.js` | Tabs, message check, Live Call Guard, help panel, language toggle |
 | `src/rules.js` | The red-flag rule engine: `Parakh.analyze(text)` |
 | `src/data.js` | Sample messages and demo calls, generated from `data/` |
-| `data/samples.json` | 40 test messages (30 scam, 10 safe), English, Hindi and Hinglish |
+| `data/samples.json` | 40 test messages (30 scam, 10 safe) |
 | `data/call_scripts.json` | Two demo scam calls |
 | `test.js` | Checks the rule engine against all 40 samples |
 | `tools/make-data.js` | Rebuilds `src/data.js` after you change `data/` |
