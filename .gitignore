@@ -1,0 +1,13 @@
+# Private planning notes
+docs/PLAN.md
+problems.txt
+
+# Secrets
+.env
+.env.*
+
+# Build and local
+node_modules/
+.netlify/
+.DS_Store
+Thumbs.db

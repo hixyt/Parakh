@@ -1,0 +1,362 @@
+[
+  {
+    "set": "A",
+    "lang": "Hindi",
+    "type": "Fake customer care number on Google",
+    "text": "Sir, मैं XYZ Pay सपोर्ट से बोल रहा हूँ। आपका रिफंड अटका है। हमारा नंबर 98XXXXXX00 है, कॉल करके स्क्रीन शेयर ऐप डाउनलोड कर लीजिए।",
+    "label": "scam",
+    "red_flags": "Unofficial mobile number as \"care\", remote-access app, unsolicited contact",
+    "id": 1
+  },
+  {
+    "set": "A",
+    "lang": "Hindi",
+    "type": "Fake \"wrong payment sent, return it\"",
+    "text": "भैया गलती से आपके नंबर पर ₹5,000 चले गए हैं, प्लीज़ वापस भेज दो, बहुत ज़रूरी है 🙏 इस UPI ID पर भेजिए: rk.help98@xyzpay",
+    "label": "scam",
+    "red_flags": "Emotional pressure, return to a different UPI ID, no real credit",
+    "id": 2
+  },
+  {
+    "set": "A",
+    "lang": "Hindi",
+    "type": "SIM / Aadhaar block threat",
+    "text": "XYZ Telecom: आपका सिम 24 घंटे में बंद हो जाएगा क्योंकि आधार KYC अधूरा है। अभी 98XXXXXX00 पर कॉल करें या xyz-kyc.link पर अपडेट करें।",
+    "label": "scam",
+    "red_flags": "Deadline threat, KYC via link, unknown number",
+    "id": 3
+  },
+  {
+    "set": "A",
+    "lang": "Hindi",
+    "type": "Fake government subsidy / scholarship",
+    "text": "राष्ट्रीय छात्रवृत्ति योजना: आपके खाते में ₹15,000 की स्कॉलरशिप आई है। पाने के लिए xyz-scholar.link पर UPI PIN डालकर वेरिफाई करें।",
+    "label": "scam",
+    "red_flags": "Asks for UPI PIN, suspicious link, \"free money\"",
+    "id": 4
+  },
+  {
+    "set": "A",
+    "lang": "Hindi",
+    "type": "Fake traffic challan",
+    "text": "ई-चालान सूचना: आपकी गाड़ी पर ₹500 का चालान बकाया है। आज ही xyz-challan.link पर भरें वरना ₹2,000 जुर्माना लगेगा।",
+    "label": "scam",
+    "red_flags": "Non-official link, penalty threat, same-day pressure",
+    "id": 5
+  },
+  {
+    "set": "A",
+    "lang": "Hinglish",
+    "type": "Fake OLX / marketplace buyer",
+    "text": "Hi, XYZ Market pe aapka bike ka ad dekha, mujhe abhi lena hai. Advance dene ke liye QR bhej raha hoon, bas scan karke PIN daal do, paisa aa jayega.",
+    "label": "scam",
+    "red_flags": "Buyer asks seller to scan QR and enter PIN (receiving money never needs a PIN)",
+    "id": 6
+  },
+  {
+    "set": "A",
+    "lang": "Hinglish",
+    "type": "Fake gift card / cashback link",
+    "text": "Congrats! Aapko XYZ Pay se ₹2,000 cashback mila hai. Claim karne ke liye abhi click karo: xyz-pay.link/cashback. Sirf aaj tak valid!",
+    "label": "scam",
+    "red_flags": "Unexpected reward, lookalike link, urgency",
+    "id": 7
+  },
+  {
+    "set": "A",
+    "lang": "Hinglish",
+    "type": "Fake investment / crypto group",
+    "text": "Bhai, humare VIP Crypto group mein join karo. 2 hafte mein paisa double guaranteed! Sirf ₹5,000 se start karo. Join: xyz-invest.link. Slots limited hain.",
+    "label": "scam",
+    "red_flags": "Guaranteed returns, scarcity pressure, unknown group link",
+    "id": 8
+  },
+  {
+    "set": "A",
+    "lang": "Hinglish",
+    "type": "Fake \"UPI ID will be blocked\"",
+    "text": "Dear user, aapka UPI ID aaj raat 12 baje block ho jayega. Block se bachne ke liye abhi 98XXXXXX00 par call karo ya PIN update karo.",
+    "label": "scam",
+    "red_flags": "Block threat with deadline, asks for PIN update, personal number",
+    "id": 9
+  },
+  {
+    "set": "A",
+    "lang": "Hinglish",
+    "type": "Lookalike UPI ID / payment link",
+    "text": "Account verify karne ke liye ₹1 bhejo is ID pe: support@xyz-bank-upi ya pay karo: xyz-pay.link/verify. Isse aapka account safe rahega.",
+    "label": "scam",
+    "red_flags": "Lookalike bank ID and domain, \"pay to verify\"",
+    "id": 10
+  },
+  {
+    "set": "A",
+    "lang": "English",
+    "type": "Fake customer care number on Google",
+    "text": "Refund of ₹3,499 is pending. Call our toll-free care 98XXXXXX00 (listed on Google) and share the 6-digit code you receive to get it credited.",
+    "label": "scam",
+    "red_flags": "Asks for code/OTP, mobile number as \"toll-free\", unsolicited refund",
+    "id": 11
+  },
+  {
+    "set": "A",
+    "lang": "English",
+    "type": "Fake \"wrong payment sent, return it\"",
+    "text": "Sorry, I sent ₹8,000 to your number by mistake. Please return it to refund.help@xyzpay. I will send my bank debit screenshot shortly.",
+    "label": "scam",
+    "red_flags": "Return to a different UPI ID, screenshot instead of real credit",
+    "id": 12
+  },
+  {
+    "set": "A",
+    "lang": "English",
+    "type": "Fake \"UPI ID will be blocked\"",
+    "text": "XYZ Bank Alert: Your UPI ID will be blocked today due to incomplete KYC. Update now: xyz-bank-kyc.link",
+    "label": "scam",
+    "red_flags": "Block threat, KYC via link, generic sender",
+    "id": 13
+  },
+  {
+    "set": "A",
+    "lang": "English",
+    "type": "Lookalike UPI ID / payment link",
+    "text": "Your electricity bill of ₹1,240 is overdue. Pay now at xyz-pay.link/bill or power will be disconnected tonight.",
+    "label": "scam",
+    "red_flags": "Lookalike pay link, disconnection threat, tonight deadline",
+    "id": 14
+  },
+  {
+    "set": "A",
+    "lang": "English",
+    "type": "SIM / Aadhaar block threat",
+    "text": "Your Aadhaar will be deactivated within 24 hours. Verify at xyz-aadhaar.link or call 98XXXXXX00 to avoid legal action.",
+    "label": "scam",
+    "red_flags": "Legal threat, verification via link, unknown number",
+    "id": 15
+  },
+  {
+    "set": "A",
+    "lang": "English",
+    "type": "Safe: UPI payment confirmation",
+    "text": "Rs.450.00 paid to XYZ Mart via UPI on 11-Dec-26. UPI Ref No. 6XXXXXXX01. If not you, call the number on the back of your card. -XYZ Bank",
+    "label": "safe",
+    "red_flags": "None (no link, no request for PIN/OTP, ref number present)",
+    "id": 16
+  },
+  {
+    "set": "A",
+    "lang": "Hindi",
+    "type": "Safe: recharge alert",
+    "text": "आपका ₹299 का रिचार्ज सफल रहा। प्लान: 1.5GB/दिन, वैधता 28 दिन (08-Jan-27 तक)। धन्यवाद, XYZ Telecom",
+    "label": "safe",
+    "red_flags": "None (informational only)",
+    "id": 17
+  },
+  {
+    "set": "A",
+    "lang": "English",
+    "type": "Safe: food delivery update",
+    "text": "Your XYZ Eats order #4XX21 is out for delivery and will arrive in about 12 mins. Enjoy your meal!",
+    "label": "safe",
+    "red_flags": "None",
+    "id": 18
+  },
+  {
+    "set": "A",
+    "lang": "Hindi",
+    "type": "Safe: cab update",
+    "text": "आपकी XYZ Cab राइड बुक हो गई है। ड्राइवर 5 मिनट में पहुँचेगा। पिकअप पर सिर्फ ड्राइवर को OTP 4821 बताएँ।",
+    "label": "safe",
+    "red_flags": "None (OTP is for in-person pickup only, no link or payment ask)",
+    "id": 19
+  },
+  {
+    "set": "A",
+    "lang": "English",
+    "type": "Safe: credit alert",
+    "text": "₹1,200.00 credited to your A/c XXXX1234 via UPI from XYZ Store on 11-Dec-26. Avl Bal: see app. -XYZ Bank",
+    "label": "safe",
+    "red_flags": "None",
+    "id": 20
+  },
+  {
+    "set": "B",
+    "lang": "Hindi (Devanagari)",
+    "type": "Fake UPI collect request",
+    "text": "प्रिय ग्राहक, आपके खाते से ₹4,999 का गलत ट्रांजैक्शन हुआ है। पैसे वापस पाने के लिए नीचे दी गई Collect Request को Accept करें और अपना UPI PIN डालें। - XYZ Bank Support",
+    "label": "scam",
+    "red_flags": "PIN is never needed to receive money; accepting a collect request sends money out",
+    "id": 21
+  },
+  {
+    "set": "B",
+    "lang": "Hindi (Devanagari)",
+    "type": "Lottery / prize",
+    "text": "बधाई हो! आपका मोबाइल नंबर XYZ Lucky Draw 2026 में ₹25,00,000 के इनाम के लिए चुना गया है। इनाम लेने के लिए ₹2,100 प्रोसेसिंग फीस भेजें। रजिस्टर करें: xyz-prize.test/claim",
+    "label": "scam",
+    "red_flags": "Unsolicited prize; upfront fee; unknown link",
+    "id": 22
+  },
+  {
+    "set": "B",
+    "lang": "Hindi (Devanagari)",
+    "type": "Fake KYC update",
+    "text": "आपका बैंक खाता आज रात 12 बजे तक बंद कर दिया जाएगा। KYC अपडेट करने के लिए यह लिंक खोलें: xyz-kyc-update.test और अपने PAN कार्ड व आधार की फोटो भेजें।",
+    "label": "scam",
+    "red_flags": "Fake deadline; suspicious link; asks for PAN and Aadhaar photo",
+    "id": 23
+  },
+  {
+    "set": "B",
+    "lang": "Hindi (Devanagari)",
+    "type": "Fake electricity disconnection",
+    "text": "प्रिय उपभोक्ता, आपका बिजली बिल ₹3,870 बकाया है। आज रात 9:30 बजे आपकी बिजली काट दी जाएगी। तुरंत भुगतान के लिए 98XXXXXX00 पर कॉल करें या यहाँ भरें: pay-bijli-xyz.test",
+    "label": "scam",
+    "red_flags": "Cutoff threat; payment via unknown number or link",
+    "id": 24
+  },
+  {
+    "set": "B",
+    "lang": "Hindi (Devanagari)",
+    "type": "Fake job offer",
+    "text": "घर बैठे काम! रोज़ ₹1,500 से ₹3,000 कमाएं, सिर्फ़ YouTube वीडियो लाइक और सब्सक्राइब करना है। जॉब जॉइन करने के लिए रजिस्ट्रेशन फीस ₹500 UPI से भेजें। Join: t.me/xyzjobs-test",
+    "label": "scam",
+    "red_flags": "Easy money; registration fee; Telegram link",
+    "id": 25
+  },
+  {
+    "set": "B",
+    "lang": "Hinglish",
+    "type": "Parcel / customs fee",
+    "text": "Dear customer, aapka parcel customs pe atka hai. 24 ghante mein ₹249 clearance fee pay karein warna parcel return ho jayega. Pay now: pqr-courier-track.test/pay",
+    "label": "scam",
+    "red_flags": "Fee to release a parcel; urgency; lookalike domain",
+    "id": 26
+  },
+  {
+    "set": "B",
+    "lang": "Hinglish",
+    "type": "Fake refund",
+    "text": "Aapka refund ₹1,876 approve ho gaya hai. Refund credit karne ke liye UPI app mein 'Receive' dabaiye aur PIN enter kijiye. Helpline: 98XXXXXX00",
+    "label": "scam",
+    "red_flags": "Refunds never need a PIN; 'Receive' that asks for PIN takes money",
+    "id": 27
+  },
+  {
+    "set": "B",
+    "lang": "Hinglish",
+    "type": "Loan app threat",
+    "text": "Aapne QuickLoanXYZ se ₹8,000 ka loan liya tha, EMI 3 din late hai. Aaj hi pay karo warna aapke contacts ko aapki photo aur message bhej diye jayenge. Pay: xyz-loan.test",
+    "label": "scam",
+    "red_flags": "Threat to contacts; harassment; unlicensed lender app",
+    "id": 28
+  },
+  {
+    "set": "B",
+    "lang": "Hinglish",
+    "type": "Fake bank account block",
+    "text": "ALERT: XYZ Bank account suspicious activity ki wajah se aaj block ho jayega. Unblock ke liye yeh link open karein: xyz-bank-verify.test aur OTP share karein.",
+    "label": "scam",
+    "red_flags": "Asks for OTP; fake block threat; lookalike link",
+    "id": 29
+  },
+  {
+    "set": "B",
+    "lang": "Hinglish",
+    "type": "QR code scam",
+    "text": "Aapka ₹500 cashback credit karne ke liye yeh QR scan karein. Scan karke payment confirm karne ke liye apna UPI PIN enter karein. QR link: xyz-qr-reward.test/c123",
+    "label": "scam",
+    "red_flags": "Scanning a QR to receive money; PIN requested to receive",
+    "id": 30
+  },
+  {
+    "set": "B",
+    "lang": "English",
+    "type": "Fake UPI collect request",
+    "text": "Your refund of Rs 12,000 from XYZ Traders is pending. Accept the UPI collect request and enter your UPI PIN to receive it within 10 minutes.",
+    "label": "scam",
+    "red_flags": "Collect request for a 'refund'; PIN; deadline pressure",
+    "id": 31
+  },
+  {
+    "set": "B",
+    "lang": "English",
+    "type": "Parcel / customs fee",
+    "text": "Your PQR Courier parcel is held at customs. Pay Rs 499 duty within 24 hrs to avoid return. Pay: pqr-customs-pay.test",
+    "label": "scam",
+    "red_flags": "Customs fee via link; urgency",
+    "id": 32
+  },
+  {
+    "set": "B",
+    "lang": "English",
+    "type": "Fake bank account block",
+    "text": "Dear customer, XYZ Bank has frozen your account due to KYC mismatch. Verify at xyz-kyc-verify.test and share the OTP to unfreeze. Do not ignore.",
+    "label": "scam",
+    "red_flags": "Freeze threat; OTP request; fake link",
+    "id": 33
+  },
+  {
+    "set": "B",
+    "lang": "English",
+    "type": "Fake job offer",
+    "text": "We are hiring part-time data typists. Earn Rs 800/hour from home. Pay a one-time Rs 350 training kit fee via UPI to start today. Reply YES on WhatsApp.",
+    "label": "scam",
+    "red_flags": "Unrealistic pay; training fee; WhatsApp-only contact",
+    "id": 34
+  },
+  {
+    "set": "B",
+    "lang": "English",
+    "type": "QR code scam",
+    "text": "Your payment of Rs 2,000 is pending. Scan this QR code to receive the money: xyz-qr-pay.test. Enter your UPI PIN to complete the refund.",
+    "label": "scam",
+    "red_flags": "Scan-to-receive; PIN to receive money",
+    "id": 35
+  },
+  {
+    "set": "B",
+    "lang": "Hindi (Devanagari)",
+    "type": "Debit alert",
+    "text": "XYZ Bank: ₹1,250.00 आपके खाते XX1234 से डेबिट हुए (UPI, Demo Cafe)। उपलब्ध बैलेंस ₹8,430.55। आपने यह लेनदेन नहीं किया तो बैंक ऐप से सूचित करें।",
+    "label": "safe",
+    "red_flags": "None (no link, no PIN or OTP request)",
+    "id": 36
+  },
+  {
+    "set": "B",
+    "lang": "English",
+    "type": "Credit alert",
+    "text": "XYZ Bank: Rs 5,000.00 credited to A/c XX1234 on 11-12-26 via NEFT from SAMPLE EMPLOYER LLP. Avl Bal Rs 13,430.55. -XYZ Bank",
+    "label": "safe",
+    "red_flags": "None (no link, no PIN or OTP request)",
+    "id": 37
+  },
+  {
+    "set": "B",
+    "lang": "English",
+    "type": "OTP message",
+    "text": "482913 is your OTP for login to XYZ Bank. Valid for 10 minutes. Never share this OTP with anyone, including bank staff. -XYZ Bank",
+    "label": "safe",
+    "red_flags": "None (standard OTP warning; no link)",
+    "id": 38
+  },
+  {
+    "set": "B",
+    "lang": "Hindi (Devanagari)",
+    "type": "Delivery update",
+    "text": "आपका ऑर्डर #XYZ-88421 आज शाम तक पहुंचेगा। डिलीवरी पार्टनर आपको 98XXXXXX00 से कॉल कर सकता है। Track: xyzshop.test/track",
+    "label": "safe",
+    "red_flags": "None (no payment or PIN request)",
+    "id": 39
+  },
+  {
+    "set": "B",
+    "lang": "English",
+    "type": "Delivery update",
+    "text": "Your PQR Courier shipment PQ88421 is out for delivery today. Expected by 6 PM. Track at pqrcourier.test/track. No payment needed.",
+    "label": "safe",
+    "red_flags": "None (no payment or PIN request)",
+    "id": 40
+  }
+]
