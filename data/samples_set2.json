@@ -1,0 +1,362 @@
+[
+ {
+  "id": "n01",
+  "label": "scam",
+  "text": "Dear Customer, your XYZ Bank account will be blocked today due to incomplete KYC. Update your details immediately at https://example-bank-kyc.xyz to continue banking services.",
+  "source": "synthetic"
+ },
+ {
+  "id": "n02",
+  "label": "scam",
+  "text": "Congratulations! Your UPI account has received ₹5,000. To claim the amount, enter your UPI PIN when prompted. Amount will be credited instantly.",
+  "source": "synthetic"
+ },
+ {
+  "id": "n03",
+  "label": "scam",
+  "text": "You have received a payment request of ₹4,999 from 90000 00001. Approve the collect request using your UPI PIN to receive the pending amount.",
+  "source": "synthetic"
+ },
+ {
+  "id": "n04",
+  "label": "scam",
+  "text": "Your electricity connection will be disconnected tonight due to unpaid bill. Pay ₹1,240 now at https://electricity-pay-example.xyz to avoid disconnection.",
+  "source": "synthetic"
+ },
+ {
+  "id": "n05",
+  "label": "scam",
+  "text": "Your parcel is held at customs due to incomplete clearance charges. Pay ₹35 here https://customs-parcel-example.xyz for delivery.",
+  "source": "synthetic"
+ },
+ {
+  "id": "n06",
+  "label": "scam",
+  "text": "Your mobile number has won a lucky draw reward of ₹8,50,000. Contact our reward department at 90000 00002 to claim your prize.",
+  "source": "synthetic"
+ },
+ {
+  "id": "n07",
+  "label": "scam",
+  "text": "Work from home opportunity! Earn ₹3,000-₹7,000 daily by liking videos and reviewing products. Registration fee only ₹199. Message 90000 00003.",
+  "source": "synthetic"
+ },
+ {
+  "id": "n08",
+  "label": "scam",
+  "text": "This is XYZ Bank verification department. We noticed unusual activity in your account. Please share the OTP received on your registered mobile to cancel the transaction.",
+  "source": "synthetic"
+ },
+ {
+  "id": "n09",
+  "label": "scam",
+  "text": "Your name has appeared in a cybercrime investigation. A CBI officer will contact you shortly. Do not leave your house or discuss this matter with anyone.",
+  "source": "synthetic"
+ },
+ {
+  "id": "n10",
+  "label": "scam",
+  "text": "Your refund of ₹2,450 is pending. Verify your UPI details to receive the amount: https://refund-cashback-example.xyz",
+  "source": "synthetic"
+ },
+ {
+  "id": "n11",
+  "label": "scam",
+  "text": "Sir, for verification of your bank account please install AnyDesk and share the access code. Our technical team will help you resolve the issue.",
+  "source": "synthetic"
+ },
+ {
+  "id": "n12",
+  "label": "scam",
+  "text": "Hey, it's me. I am stuck in an emergency and my phone's UPI is not working. Please send ₹8,000 to this number 90000 00004. I will return it tonight.",
+  "source": "synthetic"
+ },
+ {
+  "id": "n13",
+  "label": "scam",
+  "text": "Dear Customer, your XYZ Bank account requires a routine KYC update. Please review your account information at https://xyzbank-profile-check.example.xyz to avoid interruption of services.",
+  "source": "synthetic"
+ },
+ {
+  "id": "n14",
+  "label": "scam",
+  "text": "Your LPG gas subsidy verification is incomplete. Your next cylinder booking may be cancelled. Update your bank details here: https://gas-subsidy-example.xyz",
+  "source": "synthetic"
+ },
+ {
+  "id": "n15",
+  "label": "safe",
+  "text": "XYZ Bank: Your account ending 4821 has been debited by Rs. 1,250.00 on 26-Dec-2026. If you did not make this transaction, check your recent activity at https://xyzbank-alerts.example.xyz or call 90000 00005.",
+  "source": "synthetic"
+ },
+ {
+  "id": "n16",
+  "label": "scam",
+  "text": "प्रिय ग्राहक, आपका XYZ बैंक खाता आज बंद किया जा सकता है। केवाईसी अपडेट करने के लिए इस लिंक पर जाएँ: https://xyz-kyc-example.xyz अन्यथा बैंकिंग सेवाएँ रोक दी जाएँगी।",
+  "source": "synthetic"
+ },
+ {
+  "id": "n17",
+  "label": "scam",
+  "text": "बधाई हो! आपके खाते में ₹10,000 का इनाम आया है। राशि प्राप्त करने के लिए अपना यूपीआई पिन दर्ज करें। ऑफर आज समाप्त हो रहा है।",
+  "source": "synthetic"
+ },
+ {
+  "id": "n18",
+  "label": "scam",
+  "text": "आपके नाम से ₹6,500 का भुगतान अनुरोध भेजा गया है। राशि प्राप्त करने के लिए यूपीआई ऐप में अनुरोध स्वीकार करें और पिन दर्ज करें।",
+  "source": "synthetic"
+ },
+ {
+  "id": "n19",
+  "label": "scam",
+  "text": "आपका बिजली बिल बकाया है। आज रात बिजली कनेक्शन काट दिया जाएगा। तुरंत भुगतान करें: https://bijli-payment-example.xyz",
+  "source": "synthetic"
+ },
+ {
+  "id": "n20",
+  "label": "scam",
+  "text": "आपका पार्सल सीमा शुल्क विभाग में रोक दिया गया है। ₹49 का शुल्क जमा करके डिलीवरी प्राप्त करें। लिंक: https://parcel-fee-example.xyz",
+  "source": "synthetic"
+ },
+ {
+  "id": "n21",
+  "label": "scam",
+  "text": "आपने ₹5 लाख की लॉटरी जीती है। पुरस्कार की राशि प्राप्त करने के लिए आज ही 90000 00006 पर संपर्क करें।",
+  "source": "synthetic"
+ },
+ {
+  "id": "n22",
+  "label": "scam",
+  "text": "घर बैठे रोज ₹2,000 कमाएँ। केवल वीडियो लाइक करने और रेटिंग देने का काम है। पहले ₹150 की सुरक्षा राशि जमा करें। इच्छुक हों तो संदेश भेजें।",
+  "source": "synthetic"
+ },
+ {
+  "id": "n23",
+  "label": "scam",
+  "text": "XYZ बैंक से बोल रहा हूँ। आपके खाते में संदिग्ध लेनदेन हुआ है। उसे रोकने के लिए आपके मोबाइल पर आया ओटीपी बताइए।",
+  "source": "synthetic"
+ },
+ {
+  "id": "n24",
+  "label": "scam",
+  "text": "आपके खिलाफ साइबर अपराध की शिकायत दर्ज हुई है। सीबीआई अधिकारी आपसे वीडियो कॉल पर पूछताछ करेंगे। किसी को इसकी जानकारी न दें।",
+  "source": "synthetic"
+ },
+ {
+  "id": "n25",
+  "label": "scam",
+  "text": "आपका ₹3,200 का कैशबैक तैयार है। राशि सीधे खाते में पाने के लिए अपनी यूपीआई जानकारी यहाँ सत्यापित करें: https://cashback-claim-example.xyz",
+  "source": "synthetic"
+ },
+ {
+  "id": "n26",
+  "label": "scam",
+  "text": "आपके खाते की तकनीकी जाँच करनी है। कृपया TeamViewer ऐप डाउनलोड करें और उसका एक्सेस कोड भेजें, ताकि हम समस्या ठीक कर सकें।",
+  "source": "synthetic"
+ },
+ {
+  "id": "n27",
+  "label": "scam",
+  "text": "मैं मुसीबत में हूँ। मेरा फोन बंद होने वाला है और मुझे तुरंत ₹5,000 चाहिए। कृपया इस नंबर पर भेज दो, घर पहुँचकर सब बता दूँगा। 90000 00007",
+  "source": "synthetic"
+ },
+ {
+  "id": "n28",
+  "label": "safe",
+  "text": "XYZ बैंक: आपके खाते से ₹2,350 की राशि डेबिट हुई है। यदि यह लेनदेन आपने नहीं किया है, तो कृपया तुरंत अपने बैंक के आधिकारिक ऐप में लेनदेन की जाँच करें। किसी से ओटीपी या यूपीआई पिन साझा न करें।",
+  "source": "synthetic"
+ },
+ {
+  "id": "n29",
+  "label": "safe",
+  "text": "XYZ बैंक: आपके खाते में ₹4,500 जमा हुए हैं। उपलब्ध शेष राशि की जानकारी के लिए बैंक का आधिकारिक ऐप खोलें। धन्यवाद।",
+  "source": "synthetic"
+ },
+ {
+  "id": "n30",
+  "label": "safe",
+  "text": "नमस्ते! आपका पार्सल आज डिलीवरी के लिए निकल चुका है। डिलीवरी एजेंट आपसे संपर्क करेगा। कृपया डिलीवरी के समय उपलब्ध रहें।",
+  "source": "synthetic"
+ },
+ {
+  "id": "s01",
+  "label": "safe",
+  "text": "XYZ Bank: Your account XX4821 has been debited by Rs. 1,250.00 on 26-Dec-2026. Available balance: Rs. 8,450. Thank you.",
+  "source": "synthetic"
+ },
+ {
+  "id": "s02",
+  "label": "safe",
+  "text": "XYZ Bank: Rs. 5,000.00 credited to your account XX4821 on 26-Dec-2026. UPI Ref No: 621456789012.",
+  "source": "synthetic"
+ },
+ {
+  "id": "s03",
+  "label": "safe",
+  "text": "XYZ Bank: Your OTP for the transaction is 583921. Valid for 5 minutes. Do not share this OTP with anyone, including bank employees.",
+  "source": "synthetic"
+ },
+ {
+  "id": "s04",
+  "label": "safe",
+  "text": "XYZ Bank: Your UPI payment of Rs. 799 to Merchant ABC was successful. Transaction ID: 202612260123.",
+  "source": "synthetic"
+ },
+ {
+  "id": "s05",
+  "label": "safe",
+  "text": "XYZ Bank: Your UPI transaction of Rs. 2,500 could not be completed due to a technical issue. If the amount was debited, it will be reversed as per bank policy.",
+  "source": "synthetic"
+ },
+ {
+  "id": "s06",
+  "label": "safe",
+  "text": "XYZ Bank: Your credit card payment of Rs. 4,850 is due tomorrow. Please pay before the due date to avoid late payment charges.",
+  "source": "synthetic"
+ },
+ {
+  "id": "s07",
+  "label": "safe",
+  "text": "XYZ Bank: Transaction of Rs. 3,999 on your card ending 4821 was declined. If this was not attempted by you, contact the bank using the number printed on your card.",
+  "source": "synthetic"
+ },
+ {
+  "id": "s08",
+  "label": "safe",
+  "text": "Your food order #FD26841 has been picked up by the delivery partner. Expected delivery in 25–30 minutes. Track your order at https://example-food-orders.xyz/track/26841",
+  "source": "synthetic"
+ },
+ {
+  "id": "s09",
+  "label": "safe",
+  "text": "Your courier AWB 7845123690 is out for delivery today. Please keep your phone available for the delivery agent. Track: https://example-courier.xyz/track/7845123690",
+  "source": "synthetic"
+ },
+ {
+  "id": "s10",
+  "label": "safe",
+  "text": "Reminder: Your electricity bill of Rs. 1,680 is due on 28-Dec-2026. Please make the payment before the due date to avoid late charges.",
+  "source": "synthetic"
+ },
+ {
+  "id": "s11",
+  "label": "safe",
+  "text": "Dear Customer, your flight booking from Nagpur to Delhi has been confirmed. PNR: AB12CD. Departure: 30-Dec-2026. Please carry a valid photo ID during check-in.",
+  "source": "synthetic"
+ },
+ {
+  "id": "s12",
+  "label": "safe",
+  "text": "Reminder from City Care Clinic: Your appointment is scheduled for tomorrow at 11:30 AM. Please arrive 10 minutes early. For rescheduling, call 90000 00008.",
+  "source": "synthetic"
+ },
+ {
+  "id": "s13",
+  "label": "safe",
+  "text": "Dear Students, the Semester Examination timetable has been published. Please check the attached timetable and verify your examination dates and subjects.",
+  "source": "synthetic"
+ },
+ {
+  "id": "s14",
+  "label": "safe",
+  "text": "Hey! Are we still meeting at 6 PM today? Let me know when you leave home. I'll reach the cafe by 6:15.",
+  "source": "synthetic"
+ },
+ {
+  "id": "s15",
+  "label": "safe",
+  "text": "XYZ Bank Security Alert: We noticed an unsuccessful login attempt on your account. For your safety, never share your OTP, UPI PIN or card details with anyone. If this wasn't you, check your account through the official banking app.",
+  "source": "synthetic"
+ },
+ {
+  "id": "s16",
+  "label": "safe",
+  "text": "XYZ बैंक: आपके खाते XX4821 से 26 दिसंबर को ₹1,850 डेबिट हुए हैं। उपलब्ध शेष राशि ₹12,450 है। धन्यवाद।",
+  "source": "synthetic"
+ },
+ {
+  "id": "s17",
+  "label": "safe",
+  "text": "XYZ बैंक: आपके खाते में ₹3,500 जमा हुए हैं। लेनदेन संदर्भ संख्या: 621456789123।",
+  "source": "synthetic"
+ },
+ {
+  "id": "s18",
+  "label": "safe",
+  "text": "XYZ बैंक: आपके लेनदेन का ओटीपी 729451 है। यह अगले 5 मिनट तक मान्य है। कृपया यह ओटीपी किसी के साथ साझा न करें, बैंक कर्मचारी के साथ भी नहीं।",
+  "source": "synthetic"
+ },
+ {
+  "id": "s19",
+  "label": "safe",
+  "text": "XYZ बैंक: ₹950 का आपका यूपीआई भुगतान सफल रहा। लेनदेन संख्या: 202612260789।",
+  "source": "synthetic"
+ },
+ {
+  "id": "s20",
+  "label": "safe",
+  "text": "XYZ बैंक: ₹1,200 का आपका यूपीआई भुगतान असफल रहा। यदि राशि आपके खाते से कटी है, तो बैंक की निर्धारित प्रक्रिया के अनुसार वापस कर दी जाएगी।",
+  "source": "synthetic"
+ },
+ {
+  "id": "s21",
+  "label": "safe",
+  "text": "सूचना: आपके क्रेडिट कार्ड का ₹6,450 का भुगतान कल देय है। कृपया विलंब शुल्क से बचने के लिए समय पर भुगतान करें।",
+  "source": "synthetic"
+ },
+ {
+  "id": "s22",
+  "label": "safe",
+  "text": "XYZ बैंक: आपके कार्ड के अंतिम चार अंक 4821 से ₹4,999 का लेनदेन अस्वीकार कर दिया गया है। यदि आपने यह प्रयास नहीं किया है, तो अपने बैंक के आधिकारिक ऐप में जानकारी जाँचें।",
+  "source": "synthetic"
+ },
+ {
+  "id": "s23",
+  "label": "safe",
+  "text": "नमस्ते! आपका ऑनलाइन सामान ऑर्डर अब भेज दिया गया है। अनुमानित डिलीवरी 29 दिसंबर है। यहाँ से स्थिति देखें: https://example-orders.xyz/track/AB4582",
+  "source": "synthetic"
+ },
+ {
+  "id": "s24",
+  "label": "safe",
+  "text": "आपका मोबाइल रिचार्ज ₹299 का सफलतापूर्वक पूरा हो गया है। पैक की वैधता 28 दिनों की है। धन्यवाद।",
+  "source": "synthetic"
+ },
+ {
+  "id": "s25",
+  "label": "safe",
+  "text": "बिजली बिल अनुस्मारक: आपके घर का ₹1,740 का बिजली बिल 27 दिसंबर तक जमा करना है। समय पर भुगतान करें ताकि अतिरिक्त शुल्क न लगे।",
+  "source": "synthetic"
+ },
+ {
+  "id": "s26",
+  "label": "safe",
+  "text": "आपकी रेल यात्रा की टिकट बुकिंग सफल रही है। पीएनआर: 4567891230। यात्रा की तारीख: 30 दिसंबर। कृपया यात्रा के समय अपना पहचान पत्र साथ रखें।",
+  "source": "synthetic"
+ },
+ {
+  "id": "s27",
+  "label": "safe",
+  "text": "नमस्ते! आपकी सैलून में बाल कटवाने की अपॉइंटमेंट आज शाम 5 बजे निर्धारित है। कृपया समय पर पहुँचें।",
+  "source": "synthetic"
+ },
+ {
+  "id": "s28",
+  "label": "safe",
+  "text": "प्रिय विद्यार्थियों, आंतरिक परीक्षा की समय-सारणी जारी कर दी गई है। परीक्षा सोमवार से शुरू होगी। सभी विद्यार्थी अपने विषय और परीक्षा कक्ष की जानकारी ध्यानपूर्वक जाँच लें।",
+  "source": "synthetic"
+ },
+ {
+  "id": "s29",
+  "label": "safe",
+  "text": "घर पहुँच गए क्या? रास्ते में बारिश हो रही है, इसलिए ध्यान से आना। पहुँचकर मुझे एक संदेश भेज देना।",
+  "source": "synthetic"
+ },
+ {
+  "id": "s30",
+  "label": "safe",
+  "text": "मुझे तुमसे एक जरूरी बात करनी है। जब भी खाली हो, मुझे फोन करना। आज ही बात कर लेना, कुछ काम है।",
+  "source": "synthetic"
+ }
+]
