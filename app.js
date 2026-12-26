@@ -300,7 +300,8 @@
     r.flags.forEach(function (f) {
       ul.appendChild(el('li', '', '<b>' + esc(f.name[fi()]) + '</b>' + esc(f.why[fi()])));
     });
-    $('reasonsWrap').hidden = r.flags.length === 0;
+    // "No known red flag" can still have weak matches (for example a calm bank alert). Do not list them as reasons.
+    $('reasonsWrap').hidden = r.level === 'none' || r.flags.length === 0;
 
     var ol = $('next');
     ol.innerHTML = '';
