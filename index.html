@@ -38,6 +38,15 @@
         <p class="muted" data-i18n="checkIntro"></p>
         <label for="msg" class="sr-only" data-i18n="checkTitle"></label>
         <textarea id="msg" rows="5" data-i18n-ph="placeholder"></textarea>
+        <div class="drop" id="drop">
+          <input type="file" id="shotFile" accept="image/png,image/jpeg" hidden>
+          <div class="row">
+            <button type="button" id="shotBtn" class="btn ghost" data-i18n="shotBtn"></button>
+            <span class="muted small" data-i18n="shotDrop"></span>
+          </div>
+          <p class="muted small shot-note" data-i18n="shotNote"></p>
+          <p class="shot-status" id="shotStatus" aria-live="polite" hidden></p>
+        </div>
         <div class="row">
           <span class="muted small" data-i18n="trySample"></span>
           <div id="samples" class="chips"></div>

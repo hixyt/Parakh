@@ -19,6 +19,15 @@
       checkBtn: 'Check',
       clearBtn: 'Clear',
       emptyMsg: 'Paste a message first.',
+      shotBtn: 'Check a screenshot',
+      shotDrop: 'or drop a PNG or JPG screenshot here',
+      shotNote: 'The screenshot is read on your device and is not stored.',
+      shotReading: 'Reading the screenshot...',
+      shotDone: 'The text from the screenshot is in the box above. Fix any mistakes, then press Check again.',
+      shotBadType: 'Please choose a PNG or JPG image.',
+      shotTooBig: 'This image is over 5 MB. Please choose a smaller screenshot.',
+      shotNoText: 'No text found in this screenshot. Try a clearer one, or type the message.',
+      shotFail: 'Could not read the screenshot. The first time needs internet to load the text reader. You can also type the message.',
       yourMsg: 'Your message',
       whyTitle: 'Why Parakh flagged it',
       nextTitle: 'What to do next',
@@ -97,6 +106,15 @@
       checkBtn: 'जाँचें',
       clearBtn: 'साफ़ करें',
       emptyMsg: 'पहले कोई मैसेज पेस्ट करें।',
+      shotBtn: 'स्क्रीनशॉट जाँचें',
+      shotDrop: 'या PNG या JPG स्क्रीनशॉट यहाँ छोड़ें',
+      shotNote: 'स्क्रीनशॉट आपके डिवाइस पर ही पढ़ा जाता है और कहीं रखा नहीं जाता।',
+      shotReading: 'स्क्रीनशॉट पढ़ा जा रहा है...',
+      shotDone: 'स्क्रीनशॉट का टेक्स्ट ऊपर के बॉक्स में है। कोई गलती हो तो ठीक करें, फिर दोबारा जाँचें दबाएँ।',
+      shotBadType: 'कृपया PNG या JPG फ़ोटो चुनें।',
+      shotTooBig: 'यह फ़ोटो 5 MB से बड़ी है। कृपया छोटा स्क्रीनशॉट चुनें।',
+      shotNoText: 'इस स्क्रीनशॉट में कोई टेक्स्ट नहीं मिला। साफ़ स्क्रीनशॉट आज़माएँ, या मैसेज टाइप करें।',
+      shotFail: 'स्क्रीनशॉट पढ़ा नहीं जा सका। पहली बार टेक्स्ट पढ़ने वाला हिस्सा लोड करने के लिए इंटरनेट चाहिए। आप मैसेज टाइप भी कर सकते हैं।',
       yourMsg: 'आपका मैसेज',
       whyTitle: 'Parakh ने क्यों पकड़ा',
       nextTitle: 'अब क्या करें',
@@ -294,9 +312,99 @@
   $('check').addEventListener('click', runCheck);
   $('clear').addEventListener('click', function () {
     $('msg').value = ''; $('result').hidden = true; lastText = null; $('msg').placeholder = t('placeholder'); $('msg').focus();
+    if (!shot.busy) setShotStatus(null);
   });
   $('msg').addEventListener('keydown', function (e) {
     if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) runCheck();
+  });
+
+  // ---------- 1b. Check a screenshot ----------
+  // The text reader runs inside this browser. The image is never sent anywhere and is not kept.
+  // Only the reader's code and its English and Hindi language files are downloaded, the first time.
+  var OCR_SRC = 'https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js';
+  var OCR_SRI = 'sha384-GJqSu7vueQ9qN0E9yLPb3Wtpd7OrgK8KmYzC8T1IysG1bcvxvIO4qtYR/D3A991F';
+  var MAX_SHOT = 5 * 1024 * 1024;
+  var shot = { busy: false, status: null, kind: '', worker: null };
+
+  function setShotStatus(key, kind) {
+    shot.status = key; shot.kind = kind || '';
+    renderShotStatus();
+  }
+  function renderShotStatus() {
+    var p = $('shotStatus');
+    p.hidden = !shot.status;
+    p.className = 'shot-status' + (shot.kind ? ' ' + shot.kind : '');
+    p.textContent = shot.status ? t(shot.status) : '';
+  }
+
+  function loadReader() {
+    if (shot.worker) return shot.worker;
+    shot.worker = new Promise(function (resolve, reject) {
+      if (window.Tesseract) { resolve(window.Tesseract); return; }
+      var s = document.createElement('script');
+      s.src = OCR_SRC;
+      s.integrity = OCR_SRI;
+      s.crossOrigin = 'anonymous';
+      s.onload = function () { window.Tesseract ? resolve(window.Tesseract) : reject(new Error('reader missing')); };
+      s.onerror = function () { reject(new Error('reader did not load')); };
+      document.head.appendChild(s);
+    }).then(function (T) { return T.createWorker('eng+hin'); });
+    // A failed load can be tried again with the next screenshot.
+    shot.worker.catch(function () { shot.worker = null; });
+    return shot.worker;
+  }
+
+  // Joins the lines the reader found, without the extra spaces and blank lines it leaves.
+  function cleanText(s) {
+    return String(s || '').split('\n')
+      .map(function (ln) { return ln.replace(/[ \t]+/g, ' ').trim(); })
+      .join('\n').replace(/\n{3,}/g, '\n\n').trim();
+  }
+
+  function isImage(file) {
+    if (file.type === 'image/png' || file.type === 'image/jpeg') return true;
+    return !file.type && /\.(png|jpe?g)$/i.test(file.name || '');
+  }
+
+  function readShot(file) {
+    if (!file || shot.busy) return;
+    if (!isImage(file)) { setShotStatus('shotBadType', 'err'); return; }
+    if (file.size > MAX_SHOT) { setShotStatus('shotTooBig', 'err'); return; }
+    shot.busy = true;
+    $('shotBtn').disabled = true;
+    setShotStatus('shotReading', 'busy');
+    loadReader()
+      .then(function (worker) { return worker.recognize(file); })
+      .then(function (res) {
+        var text = cleanText(res && res.data && res.data.text);
+        if (!/[A-Za-z0-9ऀ-ॿ]{2,}/.test(text)) { setShotStatus('shotNoText', 'err'); return; }
+        $('msg').value = text;
+        setShotStatus('shotDone');
+        runCheck();
+      }, function () { setShotStatus('shotFail', 'err'); })
+      .then(function () {
+        shot.busy = false;
+        $('shotBtn').disabled = false;
+        $('shotFile').value = '';
+      });
+  }
+
+  $('shotBtn').addEventListener('click', function () { $('shotFile').click(); });
+  $('shotFile').addEventListener('change', function () { readShot(this.files && this.files[0]); });
+  var drop = $('drop');
+  ['dragenter', 'dragover'].forEach(function (ev) {
+    drop.addEventListener(ev, function (e) { e.preventDefault(); if (!shot.busy) drop.classList.add('over'); });
+  });
+  ['dragleave', 'drop'].forEach(function (ev) {
+    drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.remove('over'); });
+  });
+  drop.addEventListener('drop', function (e) {
+    var files = e.dataTransfer && e.dataTransfer.files;
+    if (files && files.length) readShot(files[0]);
+  });
+  // A file dropped next to the box would make the browser open it. Stop that.
+  ['dragover', 'drop'].forEach(function (ev) {
+    window.addEventListener(ev, function (e) { if (!drop.contains(e.target)) e.preventDefault(); });
   });
 
   // ---------- 2. Live Call Guard ----------
@@ -512,6 +620,7 @@
     $('copyNote').textContent = '';
     applyText();
     renderSamples();
+    renderShotStatus();
     if (lastText) renderResult(lastText);
     renderCallPick();
     if (!call.mode) setStatus('statusIdle', false);

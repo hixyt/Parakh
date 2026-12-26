@@ -98,6 +98,14 @@ textarea:focus, button:focus-visible, a:focus-visible { outline: 3px solid var(-
 }
 .btn:disabled { opacity: .5; cursor: not-allowed; }
 
+/* Screenshot drop area */
+.drop { margin-top: 12px; border: 3px dashed var(--muted); border-radius: 12px; padding: 0 12px 10px; background: #fff; }
+.drop.over { border-color: var(--ink); background: #EDE7FF; }
+.drop .shot-note { margin: 8px 0 0; }
+.shot-status { margin: 8px 0 0; font-weight: 600; }
+.shot-status.busy::before { content: ''; display: inline-block; width: 10px; height: 10px; margin-right: 8px; border-radius: 50%; background: var(--bg2); animation: blink 1s infinite; }
+.shot-status.err { color: var(--red); }
+
 /* Verdict */
 .verdict {
   display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
