@@ -31,7 +31,7 @@
       re: [/cashback|lucky\s*draw|congrat|scholarship|prize|you have won|refund|rewards?\b/i, /(बधाई|इनाम|कैशबैक|रिफंड|स्कॉलरशिप|लकी ड्रॉ)/, /\bmila hai\b|\bapprove ho gaya\b/i] },
     { id: 'fee', w: 3, name: ['Asks you to pay first to get something', 'कुछ पाने के लिए पहले पैसे माँगे'],
       why: ['A real job, parcel or refund never asks you to pay a fee first. Paying a small amount is how they start.', 'असली नौकरी, पार्सल या रिफंड पहले फ़ीस नहीं माँगते। छोटी रकम से ही ठगी शुरू होती है।'],
-      re: [/(clearance|training kit|registration|processing|advance|duty|customs)\s*(fee|charge|payment|amount)?[^.\n]{0,25}(pay|₹|rs\.?\s*\d)/i, /pay\s*(a\s*)?(one-time\s*)?(rs\.?|₹)\s*[\d,]+[^.\n]{0,25}(fee|kit|duty|clearance|training)/i, /(₹|rs\.?)\s*1\s*(bhejo|send|pay)|₹1 bhejo/i, /advance\s*(dene|de)/i, /(₹|rs\.?)\s*[\d,]+\s*(of\s*)?(fee|clearance|duty|deposit)/i, /(फीस|शुल्क|जमा)[^।.\n]{0,20}(₹|रुपये)|(₹)\s*[\d,]+[^।.\n]{0,20}(जमा|फीस|शुल्क)/] },
+      re: [/(clearance|training kit|registration|processing|advance|duty|customs)\s*(fee|charge|payment|amount)?[^.\n]{0,25}(pay|₹|rs\.?\s*\d)/i, /pay\s*(a\s*)?(one-time\s*)?(rs\.?|₹)\s*[\d,]+[^.\n]{0,25}(fee|kit|duty|clearance|training)/i, /(₹|rs\.?)\s*1\s*(bhejo|send|pay)|₹1 bhejo/i, /advance\s*(dene|de)/i, /(₹|rs\.?)\s*[\d,]+\s*(of\s*)?(fee|clearance|duty|deposit)/i, /(फीस|शुल्क|जमा\s*(करें|करके|करना|कराएँ|कर))[^।.\n]{0,20}(₹|रुपये)|(₹)\s*[\d,]+[^।.\n]{0,20}(जमा\s*(करें|करके|करना|कराएँ|कर)|फीस|शुल्क)/] },
     { id: 'link', w: 3, name: ['Fake-looking link', 'नकली दिखने वाला लिंक'],
       why: ['Official apps and banks do not send you to hyphenated look-alike links. Check the spelling before you tap.', 'असली बैंक या ऐप हाइफ़न वाले मिलते-जुलते लिंक नहीं भेजते। टैप करने से पहले स्पेलिंग जाँचें।'],
       re: [/\b[a-z0-9]+(?:-[a-z0-9]+)+\.(?:link|test|xyz|top|click|site|online|co|info|in|com)\b(?:\/\S*)?/i, /\b[a-z0-9-]+\.link\b(?:\/\S*)?/i, /\b(bit\.ly|tinyurl\.com|cutt\.ly)\/\S+/i] },
@@ -63,6 +63,11 @@
       });
       if (hit) { flags.push(r); score += r.w; if (r.critical) critical = true; }
     });
+    // A real bank alert sends you to the official app and tells you not to share anything.
+    // Such calm alerts often mention OTP, KYC or a block, so they get a small discount,
+    // but never when a critical rule (PIN, collect request, screen share, safe account) fired.
+    var calm = /आधिकारिक ऐप|official app/i.test(text) && /साझा न करें|do not share|never share/i.test(text);
+    if (calm && !critical) score = Math.max(0, score - 3);
     var level = 'none';
     if (critical || score >= 5) level = 'scam';
     else if (score >= 2) level = 'suspicious';
