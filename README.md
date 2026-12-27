@@ -62,4 +62,4 @@ The verdict is **Scam**, **Suspicious** or **No known red flag**. The first four
 - Report suspected fraud messages: Sanchar Saathi (Chakshu)
 
 ## Team Pixel Trio
-Himani Dalvi (team leader), Tanuja Deshmukh, Sayali Gundawar. Event: SnowCode 2026.
+Himani Dalvi (team leader), Sayali Gundawar , Tanuja Deshmukh. Event: SnowCode 2026.
