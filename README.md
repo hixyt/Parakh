@@ -1,55 +1,17 @@
-# Parakh
+Rewrite README.md so a hackathon judge understands the project in one minute. Keep it short, simple English, no hype words. Use this structure:
 
-**Because "urgent" is never urgent.**
+1. Title "Parakh" and the line: Because 'urgent' is never urgent.
+2. One short paragraph: Parakh checks a UPI or online scam message (typed, pasted or as a screenshot) and a live scam call, in Hindi and English, and explains the red flags in plain words. Everything runs in the browser, nothing is uploaded.
+3. Live demo: https://parakh-pixeltrio.netlify.app
+4. Demo video: (leave the text "Link will be added" for now)
+5. Features: Check a message, Check a screenshot, Live Call Guard, I've been scammed help, Hindi and English toggle.
+6. How it works: 15 fixed red-flag rules (list their names), each rule has a reason in both languages, verdict is Scam, Suspicious or No known red flag. Parakh never says 100% safe.
+7. How we tested (be honest, use exactly these numbers):
+   - Set 1: 40 messages, 40/40 correct. The rules were written while looking at these, so this is not an independent accuracy number.
+   - Set 2: 60 new synthetic messages written by someone else (26 scam, 34 safe). On the first run 51/60 were correct. We then fixed three rule patterns. Now all 26 scams are caught and 30 of 34 safe messages are correct. The 4 wrong ones are marked Suspicious, never Scam.
+   - These are synthetic messages, not real ones. Real-message testing is next.
+8. Limits: fixed rules can miss new scams, screenshot reading can make mistakes, speech recognition in Chrome sends audio to Google, the first screenshot read needs internet to load the text reader.
+9. Run it: open index.html, and node test.js for the tests.
+10. Team Pixel Trio: Himani Dalvi (team leader), Tanuja Deshmukh, Sayali Gundawar. Event: SnowCode 2026.
 
-Parakh is a UPI scam checker built by Team Pixel Trio for SnowCode Hackathon 2026.
-
-Paste a message, or let Parakh listen to a call, and it tells you if it looks like a UPI scam. It also highlights the exact words that gave it away and tells you what to do next, in English or Hindi.
-
-## Features
-- **Check a message:** paste an SMS, WhatsApp or email message. You get a verdict (Scam, Suspicious, or No known red flag), the risky words highlighted, the reason for each red flag, and next steps. Parakh never says "100% safe".
-- **Check a screenshot:** tap "Check a screenshot" or drop a PNG or JPG (up to 5 MB) of the message. Parakh reads the text in English or Hindi, puts it in the message box so you can fix any mistakes, and checks it with the same rules.
-- **Live Call Guard:** play a demo scam call, or put a real call on speaker and use the microphone. The screen turns red the moment the caller sounds like a scammer.
-- **I've been scammed:** call 1930, report on cybercrime.gov.in, and copy a ready message asking your bank to block the transaction and raise a dispute.
-- **English / Hindi** toggle.
-
-## Privacy
-- Message checks run fully in your browser. The text is not sent anywhere.
-- Screenshots are read on your device with Tesseract.js and are never uploaded or stored. The first time, the browser downloads the reader and its English and Hindi language files from the jsDelivr CDN, so this needs internet once.
-- The microphone option uses the browser's speech recognition. **Chrome sends this audio to Google for speech recognition.** Parakh does not save any audio.
-- The demo call uses a written script, so it works without a microphone.
-
-## Run it
-- Open `index.html` in Chrome, or
-- Deploy the GitHub repo on Netlify, or drag a folder with `index.html`, `style.css`, `app.js` and `src/` onto Netlify Drop (app.netlify.com/drop).
-
-No build step and no API keys.
-
-## Project files
-| File | What it does |
-|---|---|
-| `index.html` | The page and its three tabs |
-| `style.css` | The purple pixel look |
-| `app.js` | Tabs, message check, screenshot check, Live Call Guard, help panel, language toggle |
-| `src/rules.js` | The red-flag rule engine: `Parakh.analyze(text)` |
-| `src/data.js` | Sample messages and demo calls, generated from `data/` |
-| `data/samples.json` | 40 test messages (30 scam, 10 safe) |
-| `data/call_scripts.json` | Two demo scam calls |
-| `test.js` | Checks the rule engine against all 40 samples |
-| `tools/make-data.js` | Rebuilds `src/data.js` after you change `data/` |
-
-## Test
-```
-node test.js
-```
-This prints how many of the 40 sample messages Parakh labels correctly. These samples were written by our team, so this score is not a measure of real-world accuracy.
-
-## Limits
-- Parakh uses fixed rules, so a new kind of scam can slip past it. "No known red flag" is not a guarantee.
-- Reading a screenshot can miss or change words, especially in blurry or small images. Check the text in the box before you trust the result.
-- Speech recognition accuracy depends on the browser, the microphone and background noise.
-
-## Help numbers (India)
-- Cyber fraud helpline: **1930**
-- Report online: https://cybercrime.gov.in
-- Report suspected fraud messages: Sanchar Saathi (Chakshu)
+Keep the existing privacy and help-number sections if they are accurate. Do not mention docs/PLAN.md or problems.txt. Do not add any tool or AI names. Run node test.js, commit under my name, and then run git push.
