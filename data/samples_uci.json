@@ -1,0 +1,142 @@
+[
+ {
+  "id": "u01",
+  "label": "scam",
+  "text": "WINNER!! As a valued network customer you have been selected to receivea £900 prize reward! To claim call 09061XXXXXX. Claim code KL341. Valid 12 hours only.",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u02",
+  "label": "scam",
+  "text": "URGENT! You have won a 1 week FREE membership in our £100,000 Prize Jackpot! Txt the word: CLAIM to No: 81010 T&C www.dbuk.net LCCLTD POBOX 4403LDNW1A7RW18",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u03",
+  "label": "scam",
+  "text": "Had your mobile 11 months or more? U R entitled to Update to the latest colour mobiles with camera for Free! Call The Mobile Update Co FREE on 08002XXXXXX",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u04",
+  "label": "scam",
+  "text": "SIX chances to win CASH! From 100 to 20,000 pounds txt> CSH11 and send to 87575. Cost 150p/day, 6days, 16+ TsandCs apply Reply HL 4 info",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u05",
+  "label": "scam",
+  "text": "Congrats! 1 year special cinema pass for 2 is yours. call 09061XXXXXX now! C Suprman V, Matrix3, StarWars3, etc all 4 FREE! bx420-ip4-5we. 150pm. Dont miss out!",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u06",
+  "label": "scam",
+  "text": "As a valued customer, I am pleased to advise you that following recent review of your Mob No. you are awarded with a £1500 Bonus Prize, call 09066XXXXXX",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u07",
+  "label": "scam",
+  "text": "Please call our customer service representative on 0800 XXX XXXX between 10am-9pm as you have WON a guaranteed £1000 cash or £5000 prize!",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u08",
+  "label": "scam",
+  "text": "GENT! We are trying to contact you. Last weekends draw shows that you won a £1000 prize GUARANTEED. Call 09064XXXXXX. Claim Code K52. Valid 12hrs only. 150ppm",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u09",
+  "label": "scam",
+  "text": "Customer service annoncement. You have a New Years delivery waiting for you. Please call 07046XXXXXX now to arrange delivery",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u10",
+  "label": "scam",
+  "text": "We tried to contact you re your reply to our offer of a Video Handset? 750 anytime networks mins? UNLIMITED TEXT? Camcorder? Reply or call 08000XXXXXX NOW",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u11",
+  "label": "safe",
+  "text": "Nah I don't think he goes to usf, he lives around here though",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u12",
+  "label": "safe",
+  "text": "I'm gonna be home soon and i don't want to talk about this stuff anymore tonight, k? I've cried enough today.",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u13",
+  "label": "safe",
+  "text": "I'm back & we're packing the car now, I'll let you know if there's room",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u14",
+  "label": "safe",
+  "text": "Oops, I'll let you know when my roommate's done",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u15",
+  "label": "safe",
+  "text": "Fair enough, anything going on?",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u16",
+  "label": "safe",
+  "text": "Yeah hopefully, if tyler can't do it I could maybe ask around a bit",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u17",
+  "label": "safe",
+  "text": "K fyi x has a ride early tomorrow morning but he's crashing at our place tonight",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u18",
+  "label": "safe",
+  "text": "Sorry, I'll call later in meeting.",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u19",
+  "label": "safe",
+  "text": "Sorry my roommates took forever, it ok if I come by now?",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ },
+ {
+  "id": "u20",
+  "label": "safe",
+  "text": "I am waiting machan. Call me once you free.",
+  "source": "SMS Spam Collection (UCI), public dataset",
+  "from": "Tanuja Deshmukh"
+ }
+]
