@@ -5,7 +5,7 @@
 Parakh checks a UPI or online scam message (typed, pasted or as a screenshot) and a live scam call, in Hindi and English, and explains the red flags in plain words. Everything runs in the browser and nothing you check is uploaded. The one exception is the optional microphone mode, explained under Privacy.
 
 - **Live demo:** https://parakh-pixeltrio.netlify.app
-- **Demo video:** Link will be added
+- **Demo video:** https://drive.google.com/file/d/1FDFITTwJ35Aci1RIhYFSh3uJItuy3BLo/view?usp=drivesdk
 
 ## Features
 - **Check a message:** paste or type an SMS, WhatsApp or email message. You get a verdict, the risky words highlighted, the reason for each red flag, and what to do next.
@@ -37,8 +37,10 @@ The verdict is **Scam**, **Suspicious** or **No known red flag**. The first four
 
 ## How we tested
 - **Set 1** (`data/samples.json`): 40 messages, 40/40 correct. The rules were written while looking at these, so this is not an independent accuracy number.
-- **Set 2** (`data/samples_set2.json`): 60 new synthetic messages written by someone else (26 scam, 34 safe). On the first run 51/60 were correct. We then fixed three rule patterns. Now all 26 scams are caught and 30 of 34 safe messages are correct. The 4 wrong ones are marked Suspicious, never Scam.
-- These are synthetic messages, not real ones. Real-message testing is next.
+- **Set 2** (`data/samples_set2.json`): 60 new synthetic messages written by someone else (26 scam, 34 safe). On the first run 51/60 were correct. We then fixed a few rule patterns. Now all 26 scams are caught and 30 of 34 safe messages are correct. The 4 wrong ones are marked Suspicious, never Scam.
+- **Set 3** (`data/samples_uci.json`): 20 messages from the public SMS Spam Collection (Almeida and Hidalgo, 2011, UCI). English general spam, not UPI scams. 6 of 10 spam messages were flagged, none as Scam. 8 of 10 normal chats were correct. We did not change the rules for this set.
+- **Real messages** (`data/samples_real.json`): 2 real promotional messages from verified senders. Both correctly show No known red flag.
+- Sets 1 and 2 are synthetic messages, not real ones. Real-message testing is next.
 
 ## Limits
 - Fixed rules can miss new kinds of scams. "No known red flag" is not a guarantee.
